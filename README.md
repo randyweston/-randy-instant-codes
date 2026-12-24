@@ -15,3 +15,7 @@ The SHA-256 fingerprint of release `1.4.16` is:
 ## Website
 
 The landing page is `index.html`. Its supporting images are stored beside it.
+
+## Search and AI discovery
+
+The site includes `robots.txt`, `sitemap.xml`, and `llms.txt`, plus canonical, social sharing, and SoftwareApplication metadata in the page. These make the official page and release details easier for crawlers to identify; discovery and indexing still depend on each search engine or AI service.
