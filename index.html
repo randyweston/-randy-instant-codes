@@ -90,11 +90,19 @@
     .section-kicker { margin: 0 0 .55rem; color: var(--teal-dark); font-size: .75rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
     h2 { margin: 0; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.12; letter-spacing: -.055em; }
     .section-copy { max-width: 43rem; margin: .85rem 0 0; color: var(--muted); }
-    .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-    .feature { min-height: 176px; padding: 1.45rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--white); }
-    .feature-number { color: var(--teal-dark); font-size: .76rem; font-weight: 850; letter-spacing: .12em; }
-    .feature h3 { margin: .7rem 0 .4rem; font-size: 1.08rem; letter-spacing: -.025em; }
-    .feature p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .workflow-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; align-items: stretch; }
+    .workflow-card { min-width: 0; padding: clamp(1.1rem, 2.5vw, 1.6rem); border: 1px solid var(--line); border-radius: 1.15rem; background: var(--white); box-shadow: 0 12px 34px rgba(21,45,37,.045); }
+    .workflow-step { display: inline-flex; align-items: center; gap: .5rem; color: var(--teal-dark); font-size: .74rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    .workflow-step::before { content: ""; width: 1.25rem; height: 2px; background: currentColor; }
+    .workflow-card h3 { margin: .65rem 0 .4rem; font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.2; letter-spacing: -.035em; }
+    .workflow-card > p { max-width: 34rem; margin: 0; color: var(--muted); font-size: .94rem; }
+    .workflow-shot { display: grid; min-height: 500px; place-items: center; margin: 1.25rem 0 0; padding: .75rem; overflow: hidden; border: 1px solid #e4ebe6; border-radius: 1rem; background: linear-gradient(145deg, #f0f4f1, #e8efeb); }
+    .workflow-shot img { display: block; width: auto; height: clamp(360px, 38vw, 500px); max-width: 100%; object-fit: contain; border: 1px solid rgba(23,37,34,.08); border-radius: .72rem; box-shadow: 0 10px 25px rgba(23,37,34,.1); }
+    .execution-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: 1.25rem; }
+    .execution-pair figure { min-width: 0; margin: 0; padding: .55rem; border: 1px solid #e4ebe6; border-radius: .9rem; background: linear-gradient(145deg, #f0f4f1, #e8efeb); }
+    .execution-pair img { display: block; width: 100%; height: auto; border: 1px solid rgba(23,37,34,.08); border-radius: .58rem; box-shadow: 0 8px 18px rgba(23,37,34,.08); }
+    .execution-pair figcaption { margin-top: .65rem; color: var(--ink); font-size: .82rem; font-weight: 750; text-align: center; }
+    .workflow-note { margin-top: .9rem !important; padding-top: .8rem; border-top: 1px solid var(--line); font-size: .86rem !important; }
     .lower { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; margin-top: 5.5rem; }
     .about-copy { color: var(--muted); }
     .facts { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: 1.5rem 0 0; }
@@ -121,7 +129,9 @@
       h1 { font-size: clamp(2.8rem, 7vw, 4.3rem); }
       .showcase { width: min(100%, 310px); }
       .showcase-caption { right: -.7rem; }
-      .feature-grid { grid-template-columns: 1fr 1fr; }
+      .workflow-grid { grid-template-columns: 1fr 1fr; }
+      .workflow-shot { min-height: 430px; }
+      .workflow-shot img { height: 420px; }
       .lower { grid-template-columns: 1fr; margin-top: 4rem; }
     }
     @media (max-width: 620px) {
@@ -138,8 +148,12 @@
       .showcase { width: min(75%, 310px); }
       .showcase-caption { right: -1.7rem; bottom: 1.5rem; }
       main { padding: 4rem 0; }
-      .feature-grid, .facts { grid-template-columns: 1fr; }
-      .feature { min-height: 0; }
+      .workflow-grid, .facts { grid-template-columns: 1fr; }
+      .workflow-shot { min-height: 0; }
+      .workflow-shot img { height: min(520px, 125vw); }
+      .execution-pair { gap: .55rem; }
+      .execution-pair figure { padding: .4rem; }
+      .execution-pair figcaption { font-size: .76rem; }
       .lower { gap: 2.5rem; margin-top: 4rem; }
     }
     @media (max-width: 380px) {
@@ -190,14 +204,35 @@
   <main class="wrap">
     <section aria-labelledby="features-title">
       <div class="section-heading">
-        <p class="section-kicker">Made for everyday use</p>
-        <h2 id="features-title">Less searching. More doing.</h2>
-        <p class="section-copy">Keep common mobile actions organized and ready when you need them.</p>
+        <p class="section-kicker">Your workflow, at a glance</p>
+        <h2 id="features-title">Build a code. Choose how it runs.</h2>
+        <p class="section-copy">Save a custom USSD shortcut, then review the action and set its execution count before it starts.</p>
       </div>
-      <div class="feature-grid">
-        <article class="feature"><span class="feature-number">01 / SAVE</span><h3>Your codes, together</h3><p>Keep useful USSD entries in one list instead of looking them up each time.</p></article>
-        <article class="feature"><span class="feature-number">02 / ORGANIZE</span><h3>Clear at a glance</h3><p>Give each entry a name and description so the right action is easy to find.</p></article>
-        <article class="feature"><span class="feature-number">03 / SCHEDULE</span><h3>Choose how to run it</h3><p>Use a code once or schedule supported actions for later.</p></article>
+      <div class="workflow-grid">
+        <article class="workflow-card">
+          <span class="workflow-step">01 / Create</span>
+          <h3>Add your own code</h3>
+          <p>Name the shortcut, describe it, enter its USSD code, and add the follow-up options it needs.</p>
+          <figure class="workflow-shot">
+            <img src="custom-code-form.jpeg" alt="Add One Time Code form with fields for a code name, description, USSD short code, and menu options" width="820" height="1600" loading="lazy" decoding="async">
+          </figure>
+        </article>
+        <article class="workflow-card">
+          <span class="workflow-step">02 / Run</span>
+          <h3>Run once or repeat</h3>
+          <p>Choose one execution for a single run, or set a higher count for a supported repeat action.</p>
+          <div class="execution-pair">
+            <figure>
+              <img src="execution-count-one.jpeg" alt="Execute USSD Code confirmation with the number of executions set to one" width="820" height="1600" loading="lazy" decoding="async">
+              <figcaption>One execution</figcaption>
+            </figure>
+            <figure>
+              <img src="execution-count-repeat.jpeg" alt="Execute USSD Code confirmation with the number of executions set to 100" width="820" height="1600" loading="lazy" decoding="async">
+              <figcaption>Set a repeat count</figcaption>
+            </figure>
+          </div>
+          <p class="workflow-note">The app shows a five-second pause after each execution. Review the code and count before starting.</p>
+        </article>
       </div>
     </section>
     <div class="lower">
