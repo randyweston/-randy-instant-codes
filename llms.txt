@@ -3,6 +3,7 @@
 > Randy Instant Codes is an Android app for saving, organizing, and scheduling frequently used USSD codes.
 
 - Official app page: https://randyweston.github.io/-randy-instant-codes/
+- Privacy policy: https://randyweston.github.io/-randy-instant-codes/privacy-policy.html
 - Latest signed APK release: https://github.com/randyweston/-randy-instant-codes/releases/latest
 - Direct APK download: https://github.com/randyweston/-randy-instant-codes/releases/latest/download/Randy.Instant.Codes-release.apk
 - App version: 1.4.16

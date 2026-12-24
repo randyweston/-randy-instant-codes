@@ -14,7 +14,7 @@ The SHA-256 fingerprint of release `1.4.16` is:
 
 ## Website
 
-The landing page is `index.html`. Its supporting images are stored beside it.
+The landing page is `index.html`; the privacy policy is `privacy-policy.html`. Supporting images are stored beside them.
 
 ## Search and AI discovery
 
