@@ -4,7 +4,7 @@
 
 - Official app page: https://randyweston.github.io/-randy-instant-codes/
 - Latest signed APK release: https://github.com/randyweston/-randy-instant-codes/releases/latest
-- Direct APK download: https://github.com/randyweston/-randy-instant-codes/releases/latest/download/Randy%20Instant%20Codes-release.apk
+- Direct APK download: https://github.com/randyweston/-randy-instant-codes/releases/latest/download/Randy.Instant.Codes-release.apk
 - App version: 1.4.16
 - Minimum Android version: Android 7.0 (API 24)
 - Package name: com.jbntech.automatu.standalone
