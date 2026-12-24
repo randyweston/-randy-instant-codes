@@ -1,0 +1,17 @@
+﻿# Randy Instant Codes
+
+Landing page and public Android release downloads for Randy Instant Codes.
+
+## Download
+
+Get the signed Android APK from [GitHub Releases](https://github.com/randyweston/-randy-instant-codes/releases/latest).
+
+## Verify the APK
+
+The SHA-256 fingerprint of release `1.4.16` is:
+
+`6F422BF7D20DA7AC2E886593CE3063E6EAB5A5D922A143067E58A1865E67598C`
+
+## Website
+
+The landing page is `index.html`. Its supporting images are stored beside it.
