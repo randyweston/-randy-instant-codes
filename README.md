@@ -1,6 +1,7 @@
 ﻿# Randy Instant Codes
 
 Landing page and public Android release downloads for Randy Instant Codes.
+(https://randyweston.github.io/-randy-instant-codes/) 
 
 ## Download
 
