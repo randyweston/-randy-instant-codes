@@ -1,6 +1,10 @@
 # Randy Instant Codes
 
-Randy Instant Codes is an Android app for generating and managing instant codes. This repository contains the project website and the Android application source.
+Randy Instant Codes is an Android app for saving, organizing, running, and scheduling USSD shortcuts. This repository contains the project website and the Android application source.
+
+[Product page on Randy Apps](https://randy-apps.vercel.app/apps/randy-instant-codes/) · [Project landing page](https://randyweston.github.io/-randy-instant-codes/)
+
+![Randy Instant Codes showing saved USSD shortcuts](app-main-ui.jpeg)
 
 ## Download
 
