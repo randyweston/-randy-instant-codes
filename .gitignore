@@ -1,7 +1,15 @@
-﻿*.apk
+# Android Studio and Gradle local state
+.gradle/
+.idea/
+local.properties
+**/build/
+
+# Local signing material and packaged artifacts
 *.jks
 *.keystore
 *.p12
 *.pfx
 *.key
 *password*
+*.apk
+*.aab

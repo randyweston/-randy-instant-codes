@@ -1,13 +1,18 @@
-﻿# Randy Instant Codes
+# Randy Instant Codes
 
-Landing page and public Android release downloads for Randy Instant Codes.
-(https://randyweston.github.io/-randy-instant-codes/) 
+Randy Instant Codes is an Android app for generating and managing instant codes. This repository contains the project website and the Android application source.
 
 ## Download
 
-Get the signed Android APK from [GitHub Releases](https://github.com/randyweston/-randy-instant-codes/releases/latest).
+Get the signed Android APK from [GitHub Releases](https://github.com/randyweston/-randy-instant-codes/releases/latest). The source code is in [`android-app/`](android-app/).
 
-## Verify the APK
+## Build the Android app
+
+Open `android-app` in Android Studio with JDK 17 and Android SDK Platform 35 installed. The project uses Android Gradle Plugin 8.10.1. The source checkout does not include a Gradle wrapper; Android Studio can use an installed Gradle distribution compatible with that plugin.
+
+See [`android-app/README.md`](android-app/README.md) for source layout and build details.
+
+## Verify the published APK
 
 The SHA-256 fingerprint of release `1.4.16` is:
 
@@ -17,6 +22,6 @@ The SHA-256 fingerprint of release `1.4.16` is:
 
 The landing page is `index.html`; the privacy policy is `privacy-policy.html`. Supporting images are stored beside them.
 
-## Search and AI discovery
+## License
 
-The site includes `robots.txt`, `sitemap.xml`, and `llms.txt`, plus canonical, social sharing, and SoftwareApplication metadata in the page. These make the official page and release details easier for crawlers to identify; discovery and indexing still depend on each search engine or AI service.
+Project code is licensed under [GNU GPL v3.0 or later](LICENSE). Third-party components retain their respective licenses; notices are included with the Android source under `android-app/app/src/main/assets/third_party/` and `android-app/app/src/main/res/raw/licenses.txt`.

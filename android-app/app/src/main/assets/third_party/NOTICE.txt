@@ -1,0 +1,8 @@
+﻿Icon: Bulb Icon from the Captiva icon pack
+Designer: bokehlicia
+Source page: https://www.iconarchive.com/show/captiva-icons-by-bokehlicia/bulb-icon.html
+Original image: https://icons.iconarchive.com/icons/bokehlicia/captiva/256/bulb-icon.png
+License listed by IconArchive: GNU General Public License (GPL); the page links to GPLv3.
+Commercial use: Allowed according to the source page.
+
+The original 256px PNG is included in this directory. The mipmap launcher images are resized copies of that PNG. GPL-3.0.txt contains the linked license text.

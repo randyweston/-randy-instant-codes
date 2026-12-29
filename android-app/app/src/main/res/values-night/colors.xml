@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cardStrokeIconColor">@color/dark_gray</color>
+    <color name="primaryCardBackgroundColor">#000000</color>
+    <color name="primaryCardSelectedBackgroundColor">#197d6c</color>
+    <color name="primaryIconColor">#ffffff</color>
+    <color name="primaryTextColor">#ffffff</color>
+</resources>

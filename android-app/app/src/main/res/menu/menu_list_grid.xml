@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/outline_lists_24"
+        android:id="@+id/action_toggle_menu_layout"
+        android:title="@string/grid_layout"
+        app:showAsAction="always"/>
+    <item
+        android:id="@+id/menu_stop_running_codes"
+        android:visible="false"
+        android:title="@string/stop_transactions"
+        app:showAsAction="never"/>
+</menu>
